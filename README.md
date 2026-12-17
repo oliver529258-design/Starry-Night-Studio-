@@ -1,6 +1,6 @@
-# Starry Night Studio
+# Starry Night Studio — GitHub Pages version
 
-User-friendly Starry Night Studio website with a starry-night landing page, business card view, and owner-only admin panel.
+Static GitHub Pages version. The admin panel uses browser localStorage, so edits are saved only in the same browser/device. It has no server or database.
 
 ## Run locally
 
@@ -9,12 +9,8 @@ npm install
 npm run dev
 ```
 
-Open `http://localhost:3000`.
+## GitHub Pages
 
-## Pages
+In the repository, open **Settings → Pages**, choose **GitHub Actions** as the source, or deploy the `dist` folder with a Pages workflow. The public page is `/`; the admin page is `/admin`; the business card is `/business-card`.
 
-- `/` — public website
-- `/business-card` — printable business card with a blank QR area
-- `/admin` — owner admin login and content editor
-
-The admin password is provided through the `STARRY_ADMIN_PASSWORD` environment variable. Do not commit passwords or `.env` files.
+After uploading these files, open **Settings → Pages**, set **Source** to **GitHub Actions**, and wait for the `Deploy to GitHub Pages` workflow to finish.
